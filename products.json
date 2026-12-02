@@ -1,0 +1,16 @@
+[
+    {
+        "pro_id": 1,
+        "name": "bodycone dress",
+        "price": 5400.0,
+        "quantity": 0,
+        "category": "Cloths"
+    },
+    {
+        "pro_id": 2,
+        "name": "Amul almond",
+        "price": 250.0,
+        "quantity": 2,
+        "category": "Chocolate"
+    }
+]
